@@ -6,8 +6,7 @@ Getting started
 -------------
 You can download the svyMobile project through git and import into the Servoy Developer to view the solution.
 
-Building Phonegap solution
--------------
+# Build Requirements
 ### Phonegap CLI requirements
 [Node.js](nodejs.org) - Javascript runtime. (v6.1 is used in this solution)
 
@@ -21,15 +20,85 @@ Building Phonegap solution
 [Xcode](https://developer.apple.com/download) - For iOS devices.
 
 *Note that you can only build for iOS on a machine running Mac OS.
-
-Build commands
--------------
-
-### Install grunt and some additional plugins (Optional)
-Grunt is a javascript task runner that will help automate some of the building processes. 
-All configurations for this tool will be in the Gruntfile.js
+# Installation and Configration
+Install phonegap using the command with administrative control:
 ```
+npm install -g phonegap
+```
+
+Create a new phonegap project (Optional* Note that the repository already has an 'app' directory already generated)
+```
+phonegap create /app/path --id “my.app.id” --name “my app”
+```
+
+## Auto generated directory structure
+
+Important items and directories
+config.xml --> main configuration file
+
+platforms -- > platform source (auto generated) *
+
+plugins -- > native plugins (camera, location, etc..) *
+
+www -- > application source
+
+*Empty until you generate a build or install plugins.
+
+--------------
+In order to connect to a servoy app - we use an iframe in the main index.html file.
+```
+<iframe id="iframe" src='http://10.0.2.2:8080*/solutions/*solutionName/index.html?f=main' 
+style="width:100vw; height:100vh; border: none;">
+</iframe>
+```
+
+*If using the android emulator we can specify the 10.0.2.2 address. This will point to localhost/127.0.0.1.  When deploying a production release the src tag must be updated to point to the deployed app url.
+
+
+# Build Commands
+## How to generate Android & iOS builds
+### Build for Android
+```
+phonegap build android --debug or --release
+```
+### Build for iOS
+```
+phonegap build ios --debug or --release
+```
+Running either of the commands will generate a ios/android folder within the ‘platforms’ directory.
+
+It will also output the build files under :
+myapp/platforms/android/build/
+myapp/platforms/ios/build/ 
+
+## Preview a build using the emulator
+
+### Run in Android emulator
+```
+phonegap run android
+```
+### Build for iOS
+```
+phonegap run ios
+```
+
+## Install grunt (Optional)
+Grunt is a javascript task runner that can help automate some of the building processes. 
+All configurations for this tool will be in the 'Gruntfile.js' file.  
+```
+//install grunt and it's plugins.
 npm install 
+```
+## Grunt commands
+```
+//update build versions
+grunt bump
+
+//setup phonegap app structure
+grunt setupApp
+
+//deploy a build using scp
+grunt deploy
 ```
 ### Android specific commands
 ```
@@ -39,5 +108,15 @@ grunt buildAE
 //build a debug binary and send it to the running emulator
 grunt buildDD
 
+//build a release binary
+grunt buildDR
+```
 
+### iOS specific commands
+```
+//build a debug binary and startup an emulator
+grunt buildID
+
+//build a release binary.
+grunt buildIR
 
