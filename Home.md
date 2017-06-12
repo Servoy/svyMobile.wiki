@@ -8,9 +8,9 @@ You can download the svyMobile project through git and import into the Servoy De
 
 # Build Requirements
 ### Phonegap CLI requirements
-[Node.js](nodejs.org) - Javascript runtime. (v6.1 is used in this solution)
+[Node.js](https://nodejs.org) - Javascript runtime. (v6.1 is used in this solution)
 
-[GIT](git-scm.com) - Open source dist system. (v1.9 is used in this solution)
+[GIT](https://git-scm.com) - Open source dist system. (v1.9 is used in this solution)
 
 [Phonegap CLI](http://docs.phonegap.com/references/phonegap-cli/install/) (v6.5 is used in this solution)
 
