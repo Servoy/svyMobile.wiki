@@ -13,7 +13,8 @@ Node.js (nodejs.org) - Javascript runtime.
 Git (git-scm.com) - Open source dist system. 
 NPM (package manager) comes with Node.js.
 
-Versions used
+Versions used in this wiki:
+
 Node.js v6.11, Git v1.9, NPM v3.1, Phonegap v6.5
 
 Once you have those packages installed you can start building the app using the following commands:
