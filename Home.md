@@ -25,21 +25,19 @@ Building Phonegap solution
 Build commands
 -------------
 
-Once you have installed the required software above, you can start building using the following commands:
+### Install grunt and some additional plugins (Optional)
+Grunt is a javascript task runner that will help automate some of the building processes. 
+All configurations for this tool will be in the Gruntfile.js
 ```
-//first install all required packages using NPM.  It will also install the javascript task runner 'grunt' to assist us in building a binary and execute commands. All configuration will be in the Gruntfile.js
-
 npm install 
-
-//Next startup the Servoy Developer and import/activate the 'svyMobile' solution.
 ```
-### Build for Android
-
-
-//Run the Android emulator
+### Android specific commands
+```
+//run android emulator (default name is 'EMU')
 grunt buildAE
 
-//Builds a debug binary and will send it to the running emulator
-//It connects to the Servoy developer's running build. (assuming it uses the default port 8080)
+//build a debug binary and send it to the running emulator
 grunt buildDD
+
+
 
