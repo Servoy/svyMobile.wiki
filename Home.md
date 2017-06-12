@@ -10,13 +10,15 @@ Building Phonegap solution
 -------------
 ### Phonegap CLI requirements
 [Node.js](nodejs.org) - Javascript runtime. (v6.1 is used in this wiki)
+
 [GIT](git-scm.com) - Open source dist system. (v1.9 is used in this wiki)
+
 [Phonegap CLI](http://docs.phonegap.com/references/phonegap-cli/install/) (v6.5 is used in this wiki)
 
 ### Platform specific software requirements
-[Android SDK](https://developer.android.com/studio/index.html)
+[Android SDK](https://developer.android.com/studio/index.html) - For devices running Android.
 
-[Xcode](https://developer.apple.com/download)
+[Xcode](https://developer.apple.com/download) - For iOS devices.
 
 *Note that you can only build for iOS on a machine running Mac OS.
 
