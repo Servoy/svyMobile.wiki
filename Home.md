@@ -9,11 +9,11 @@ You can download the svyMobile project through git and import into the Servoy De
 Building Phonegap solution
 -------------
 ### Phonegap CLI requirements
-[Node.js](nodejs.org) - Javascript runtime. (v6.1 is used in this wiki)
+[Node.js](nodejs.org) - Javascript runtime. (v6.1 is used in this solution)
 
-[GIT](git-scm.com) - Open source dist system. (v1.9 is used in this wiki)
+[GIT](git-scm.com) - Open source dist system. (v1.9 is used in this solution)
 
-[Phonegap CLI](http://docs.phonegap.com/references/phonegap-cli/install/) (v6.5 is used in this wiki)
+[Phonegap CLI](http://docs.phonegap.com/references/phonegap-cli/install/) (v6.5 is used in this solution)
 
 ### Platform specific software requirements
 [Android SDK](https://developer.android.com/studio/index.html) - For devices running Android.
@@ -24,16 +24,19 @@ Building Phonegap solution
 
 Build commands
 -------------
-Once you have installed the required software above, you can start building using the following commands:
 
-//first install all required packages using NPM.
+Once you have installed the required software above, you can start building using the following commands:
+```
+//first install all required packages using NPM.  It will also install the javascript task runner 'grunt' to assist us in building a binary and execute commands. All configuration will be in the Gruntfile.js
+
 npm install 
 
 //Next startup the Servoy Developer and import/activate the 'svyMobile' solution.
- 
-//Use the javascript task runner 'grunt' to build a binary and execute commands.  This tool will help automate some of the Phonegap commands.
+```
+### Build for Android
 
-//Run the Android emulator (default name is 'EMU' - this should be changed to whatever your emulator name is.)
+
+//Run the Android emulator
 grunt buildAE
 
 //Builds a debug binary and will send it to the running emulator
