@@ -85,22 +85,22 @@ phonegap run ios
 Grunt is a javascript task runner that can help automate some of the building processes. 
 All configurations for this tool will be in the 'Gruntfile.js' file.  
 
-### install grunt and it's plugins.
+install grunt and it's plugins.
 ```
 npm install 
 ```
 
 # Grunt commands
 
-### update build versions
+update build versions
 ```
 grunt bump
 ```
-### setup Phonegap app project
+setup Phonegap app project
 ```
 grunt setupApp
 ```
-### deploy a build using scp
+deploy a build using scp
 ```
 grunt deploy
 ```
@@ -114,18 +114,18 @@ build a debug binary and send it to the running emulator
 ```
 grunt buildDD
 ```
-### build a release binary
+build a release binary
 ```
 grunt buildDR
 ```
 
 ## iOS specific commands
-### Build a debug binary and startup an emulator
+Build a debug binary and startup an emulator
 ```
 grunt buildID
 ```
 
-### Build a release binary.
+Build a release binary.
 ```
 grunt buildIR
 ```
