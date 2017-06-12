@@ -56,7 +56,7 @@ style="width:100vw; height:100vh; border: none;">
 *If using the android emulator we can specify the 10.0.2.2 address. This will point to localhost/127.0.0.1.  When deploying a production release the src tag must be updated to point to the deployed app url.
 
 
-# Build Generation
+# Generate a Phonegap build
 
 ### Build for Android
 ```
