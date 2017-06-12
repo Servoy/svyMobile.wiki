@@ -91,7 +91,6 @@ npm install
 ```
 
 # Grunt commands
-
 update build versions
 ```
 grunt bump
@@ -104,7 +103,7 @@ deploy a build using scp
 ```
 grunt deploy
 ```
-## Android specific
+### Android
 
 run android emulator
 ```
@@ -119,7 +118,7 @@ build a release binary
 grunt buildDR
 ```
 
-## iOS specific
+### iOS
 Build a debug binary and startup an emulator
 ```
 grunt buildID
