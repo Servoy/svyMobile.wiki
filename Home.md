@@ -85,38 +85,93 @@ phonegap run ios
 ## Install grunt (Optional)
 Grunt is a javascript task runner that can help automate some of the building processes. 
 All configurations for this tool will be in the 'Gruntfile.js' file.  
+
+### install grunt and it's plugins.
 ```
-//install grunt and it's plugins.
 npm install 
 ```
-## Grunt commands
+
+# Grunt commands
+
+### update build versions
 ```
-//update build versions
 grunt bump
-
-//setup phonegap app structure
+```
+### setup Phonegap app project
+```
 grunt setupApp
-
-//deploy a build using scp
+```
+### deploy a build using scp
+```
 grunt deploy
 ```
-### Android specific commands
+## Android specific commands
+
+run android emulator
 ```
-//run android emulator (default name is 'EMU')
 grunt buildAE
-
-//build a debug binary and send it to the running emulator
+```
+build a debug binary and send it to the running emulator
+```
 grunt buildDD
-
-//build a release binary
+```
+### build a release binary
+```
 grunt buildDR
 ```
 
-### iOS specific commands
+## iOS specific commands
+### Build a debug binary and startup an emulator
 ```
-//build a debug binary and startup an emulator
 grunt buildID
+```
 
-//build a release binary.
+### Build a release binary.
+```
 grunt buildIR
+```
+
+## Deploying to App store (Android)
+### Generate a key store
+```
+$ keytool -genkey -v -keystore my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000
+```
+
+### Create a build.json file
+```
+{
+    "android": {
+           "release": {
+           "keystore": "my-release-key.keystore",
+            "storePassword": "***",
+            "alias": "Android key",
+            "password" : "***",
+            "keystoreType": ""
+        }
+    }
+}
+```
+### Build a signed binary using the keystore
+```
+phonegap build android --release --buildConfig build.json
+```
+
+## Deploying to App store (iOS)
+
+### Sign up for Apple Developer account
+1. Create Certificates for iOS Distribution
+2. Add iOS application ID “my.app.id” (same ID as in the config.xml file.
+3. Add iOS Provision Profiles for your application
+4. Use Xcode to generate a build.
+
+
+
+
+
+
+
+
+
+
+
 
