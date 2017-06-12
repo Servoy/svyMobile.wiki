@@ -6,7 +6,8 @@ Getting started
 -------------
 You can download the svyMobile project through git and import into the Servoy Developer to view the solution.
 
-# Build Requirements
+Requirements
+-------------
 ### Phonegap CLI requirements
 [Node.js](https://nodejs.org) - Javascript runtime. (v6.1 is used in this solution)
 
@@ -31,9 +32,9 @@ Create a new phonegap project (Optional* Note that the repository already has an
 phonegap create /app/path --id “my.app.id” --name “my app”
 ```
 
-## Auto generated directory structure
+### Phonegap directory structure
 
-Important items and directories
+Important items and directories that will be auto generated.
 config.xml --> main configuration file
 
 platforms -- > platform source (auto generated) *
@@ -55,8 +56,8 @@ style="width:100vw; height:100vh; border: none;">
 *If using the android emulator we can specify the 10.0.2.2 address. This will point to localhost/127.0.0.1.  When deploying a production release the src tag must be updated to point to the deployed app url.
 
 
-# Build Commands
-## How to generate Android & iOS builds
+# Build Generation
+
 ### Build for Android
 ```
 phonegap build android --debug or --release
@@ -70,8 +71,6 @@ Running either of the commands will generate a ios/android folder within the ‘
 It will also output the build files under :
 myapp/platforms/android/build/
 myapp/platforms/ios/build/ 
-
-## Preview a build using the emulator
 
 ### Run in Android emulator
 ```
