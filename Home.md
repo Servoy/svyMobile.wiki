@@ -104,7 +104,7 @@ deploy a build using scp
 ```
 grunt deploy
 ```
-## Android specific commands
+## Android specific
 
 run android emulator
 ```
@@ -119,7 +119,7 @@ build a release binary
 grunt buildDR
 ```
 
-## iOS specific commands
+## iOS specific
 Build a debug binary and startup an emulator
 ```
 grunt buildID
