@@ -27,7 +27,7 @@ Install phonegap using the command with administrative control:
 npm install -g phonegap
 ```
 
-Create a new phonegap project (Optional* Note that the repository already has an 'app' directory already generated)
+Create a new phonegap project (Optional* Note that the repository already has an 'app' directory generated)
 ```
 phonegap create /app/path --id “my.app.id” --name “my app”
 ```
