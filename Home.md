@@ -15,7 +15,7 @@ Requirements
 
 [Phonegap CLI](http://docs.phonegap.com/references/phonegap-cli/install/) (v6.5 is used in this solution)
 
-### Platform specific software requirements
+### Platform specific requirements
 [Android SDK](https://developer.android.com/studio/index.html) - For devices running Android.
 
 [Xcode](https://developer.apple.com/download) - For iOS devices.
