@@ -35,6 +35,7 @@ phonegap create /app/path --id “my.app.id” --name “my app”
 ### Phonegap directory structure
 
 Important items and directories that will be auto generated.
+
 config.xml --> main configuration file
 
 platforms -- > platform source (auto generated) *
