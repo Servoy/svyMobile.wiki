@@ -88,6 +88,7 @@ All configurations for this tool will be in the 'Gruntfile.js' file.
 
 install grunt and it's plugins.
 ```
+npm install -g grunt-cli
 npm install 
 ```
 
