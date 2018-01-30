@@ -46,7 +46,7 @@ www -- > application source
 
 *Empty until you generate a build or install plugins.
 
-You can see an example of the structures required [here](https://github.com/Servoy/svyMobile/tree/master/app).
+You can see an example of the structures generated for this particular sample [here](https://github.com/Servoy/svyMobile/tree/master/app).
 
 --------------
 In order to connect to a servoy app - we use an iframe in the main index.html file.
