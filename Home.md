@@ -53,8 +53,9 @@ In order to connect to a servoy app - we use an iframe in the main index.html fi
 style="width:100vw; height:100vh; border: none;">
 </iframe>
 ```
+The full index.html example can be found [here](https://github.com/Servoy/svyMobile/blob/master/app/www/index.html)
 
-*If using the android emulator we can specify the 10.0.2.2 address. This will point to localhost/127.0.0.1.  When deploying a production release the src tag must be updated to point to the deployed app url.
+*If using the android emulator we can specify the 10.0.2.2 address. This will point to localhost/127.0.0.1.  When deploying a production release the src tag must be updated to point to the deployed app URL.  You will need to update the src attribute to point to do this.
 
 
 # Generate a Phonegap build
