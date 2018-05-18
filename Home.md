@@ -23,7 +23,7 @@ Requirements
 *Note that you can only build for iOS on a machine running Mac OS.
 
 ### Phonegap Build
-[PhoneGap Build](https://build.phonegap.com) You can use this service as an alternative to the CLI as well. If you are going this route, you would only need to provide a zip with the structure of the application.  (config.xml && www folder)
+Alternatively you can use the [PhoneGap Build Service](https://build.phonegap.com) instead of building through CLI. If you are going this route you would only need to provide a zip archive with the structure of the app folder.  (config.xml && www folder).
 
 # Installation and Configration
 Install phonegap using the command with administrative control:
