@@ -170,7 +170,7 @@ phonegap build android --release --buildConfig build.json
 3. Add iOS Provision Profiles for your application
 4. Use Xcode to generate a build.
 
-##MISC
+## MISC
 Note that the current build uses a few cordova plugins which require additional account registration. [FCM](https://firebase.google.com/docs/cloud-messaging/) in particular requires an additional file to build properly.
 
 
