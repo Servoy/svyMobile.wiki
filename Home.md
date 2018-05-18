@@ -171,7 +171,7 @@ phonegap build android --release --buildConfig build.json
 4. Use Xcode to generate a build.
 
 ## MISC
-Note that the current build uses a few cordova plugins which require additional account registration. [FCM](https://firebase.google.com/docs/cloud-messaging/) in particular requires an additional file to build properly.
+Note that the current build uses a few cordova plugins which require additional account registration. [FCM](https://firebase.google.com/docs/cloud-messaging/) in particular requires an additional file to build properly (google-services.json).
 
 
 
