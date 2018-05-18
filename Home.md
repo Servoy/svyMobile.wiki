@@ -25,6 +25,9 @@ Requirements
 ### Phonegap Build
 Alternatively you can use the [PhoneGap Build Service](https://build.phonegap.com) instead of building through CLI. If you are going this route you would only need to provide a zip archive with the structure of the app folder.  (config.xml && www folder).
 
+## Plugin Usage
+Note that the current build uses a few cordova plugins which require additional account registration. [FCM](https://firebase.google.com/docs/cloud-messaging/) in particular requires an additional file to build properly (google-services.json).  Please refer to the particular plugins documentation on this matter.
+
 # Installation and Configration
 Install phonegap using the command with administrative control:
 ```
@@ -170,8 +173,7 @@ phonegap build android --release --buildConfig build.json
 3. Add iOS Provision Profiles for your application
 4. Use Xcode to generate a build.
 
-## MISC
-Note that the current build uses a few cordova plugins which require additional account registration. [FCM](https://firebase.google.com/docs/cloud-messaging/) in particular requires an additional file to build properly (google-services.json).
+
 
 
 
