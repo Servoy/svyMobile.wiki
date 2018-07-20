@@ -5,6 +5,7 @@ This wiki provides comprehensive documentation for using the **svyMobile** sampl
 Getting started
 -------------
 You can download the svyMobile project through git and import into the Servoy Developer to view the solution.
+For additional documentation in regards to deployment to the app store via cloud build check out the following [guide](https://drive.google.com/drive/u/1/folders/1pskgYyygdsDXyPI3ZUV0yddbymHEM4Jd)
 
 Requirements
 -------------
