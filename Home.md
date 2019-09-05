@@ -8,7 +8,7 @@ You can download the svyMobile project through git and import into the Servoy De
 
 Creating Binary for iOS/Android Devices
 ----------------------------------------
-In order to build the binary correctly, we need to first register for push notification accounts at [FCM](https://firebase.google.com/docs/cloud-messaging/).  Then download the following app [template.zip](https://drive.google.com/open?id=1h7KdGeIFq-ELwM3eFeY-cplIrLrI6rtk), which contains all the configuration for plugins used for svyMobile Application.
+In order to build the binary correctly with all features we need to first register for push notification accounts at [FCM](https://firebase.google.com/docs/cloud-messaging/).  Then download the following app [template.zip](https://drive.google.com/open?id=1h7KdGeIFq-ELwM3eFeY-cplIrLrI6rtk), which contains all the configuration for plugins used for svyMobile Application.
 Within the template we must replace the two files (google-services.json,GoogleService-Info.plist) from FCM
 
 For more deployment details check out the following [guide](https://docs.google.com/document/u/1/d/e/2PACX-1vTVw6Q4RYwnZE9F4f_-kRxxhFX-yV0adL_wdHwADJMNLGwBa9fUQaEF2LWuW3xD_kW3sOowrQZEXbvY/pub?&embedded=true).
