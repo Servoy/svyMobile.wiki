@@ -6,7 +6,7 @@ Getting started
 -------------
 You can download the svyMobile project through git and import into the Servoy Developer to view the solution.
 
-For deployment check out the following [guide](https://docs.google.com/document/u/1/d/e/2PACX-1vTVw6Q4RYwnZE9F4f_-kRxxhFX-yV0adL_wdHwADJMNLGwBa9fUQaEF2LWuW3xD_kW3sOowrQZEXbvY/pub?&embedded=true).
+For deployment details check out the following [guide](https://docs.google.com/document/u/1/d/e/2PACX-1vTVw6Q4RYwnZE9F4f_-kRxxhFX-yV0adL_wdHwADJMNLGwBa9fUQaEF2LWuW3xD_kW3sOowrQZEXbvY/pub?&embedded=true).
 
 ## Plugin Usage
 Note that the current build uses a few cordova plugins which require additional account registration. [FCM](https://firebase.google.com/docs/cloud-messaging/) in particular supports the push messaging feature, will require additional files to build properly (google-services.json,GoogleService-Info.plist).  Please refer to the particular plugins documentation on this matter.
