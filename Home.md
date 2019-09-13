@@ -11,7 +11,7 @@ Creating Binary for iOS/Android Devices
 In order to build the binary correctly with all features we need to first register for push notification accounts at [FCM](https://firebase.google.com/docs/cloud-messaging/).  Then download the following app [template.zip](https://drive.google.com/open?id=1h7KdGeIFq-ELwM3eFeY-cplIrLrI6rtk), which contains all the configuration for plugins used for svyMobile app.
 Within the template we must replace the two files (google-services.json,GoogleService-Info.plist) from FCM console after registration.
 
-Alternatively you can also try Servoy's [Phonegap Build Generator (Currently in BETA)](https://svymobile.servoy.com/solutions/phonegapUtils/index.html#main).  This application can help you fill out the template source required by [Phonegap Cloud Build](https://build.phonegap.com/apps).
+Alternatively you can also try Servoy's [Phonegap Build Generator](https://svymobile.servoy.com/solutions/phonegapUtils/index.html#main) (currently in beta status).  This application can help you fill out the template source required by [Phonegap Cloud Build](https://build.phonegap.com/apps).
 
 
 For more deployment details check out the following [guide](https://docs.google.com/document/u/1/d/e/2PACX-1vTVw6Q4RYwnZE9F4f_-kRxxhFX-yV0adL_wdHwADJMNLGwBa9fUQaEF2LWuW3xD_kW3sOowrQZEXbvY/pub?&embedded=true).
