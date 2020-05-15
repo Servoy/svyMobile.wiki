@@ -21,8 +21,14 @@ For more deployment details check out the following [guide](https://docs.google.
 PWA
 -------------
 The application can also be installed as a PWA from mobile/desktop browsers.
-The manifest information is within the media folder svyMobile solution
 
+To setup your own Manifest file use either the template from within the media folder of svyMobile Solution
+or right click on the media and generate one yourself.
+
+For more information please follow the wiki [here](https://wiki.servoy.com/pages/viewpage.action?pageId=22413412)
+
+If wanting to setup service-workers add a loader script by using plugins.ngclientutils.contributedTags.
+Keep the actual service-worker.js within the root context.  Within developer, that can be found under the installation directory (application_server/server/webapps/ROOT)
 
 
 
