@@ -18,9 +18,10 @@ For more deployment details check out the following [guide](https://docs.google.
 
 
 
-
-
-
+PWA
+-------------
+The application can also be installed as a PWA from mobile/desktop browsers.
+The manifest information is within the media folder svyMobile solution
 
 
 
