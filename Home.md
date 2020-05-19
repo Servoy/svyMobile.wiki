@@ -27,8 +27,8 @@ or right click on the media and generate one yourself.
 
 For more information please follow the wiki [here](https://wiki.servoy.com/pages/viewpage.action?pageId=22413412)
 
-If wanting to setup service-workers add a loader script by using plugins.ngclientutils.contributedTags.
-Keep the actual service-worker.js within the root context.  Within developer, that can be found under the installation directory (application_server/server/webapps/ROOT)
+If you want to setup service-workers, add a loader script by using plugins.ngclientutils.contributedTags.
+Keep the actual service-worker.js within the root context.  If running developer the ROOT context can be found under the installation directory (application_server/server/webapps/ROOT)
 
 
 
