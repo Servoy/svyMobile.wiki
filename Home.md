@@ -25,7 +25,7 @@ The application can also be installed as a PWA from mobile/desktop browsers.
 To setup your own Manifest file use either the template from within the media folder of svyMobile Solution
 or right click on the media and generate one yourself.
 
-You can also generate an example with some icons via a thirdparty web [application](https://app-manifest.firebaseapp.com/).  Make sure to update the images referenced in the package.
+You can also generate an example with some icons via a thirdparty [web application](https://app-manifest.firebaseapp.com/).  Make sure to update the images referenced in the package.
 
 For more information please follow the wiki [here](https://wiki.servoy.com/pages/viewpage.action?pageId=22413412)
 
