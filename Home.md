@@ -24,7 +24,7 @@ The application can also be installed as a PWA from mobile/desktop browsers.
 
 To setup your own Manifest and head-index-contributions.html file. Use either the template from within the media folder of svyMobile Solution or if starting from a new solution, right click on the media and generate the files.
 
-You can also get an example with some custom icon sizes via a thirdparty [web application](https://app-manifest.firebaseapp.com/).  Make sure to update the images referenced in the zip provided.
+You can also get an example with some custom icon sizes via a thirdparty [web application](https://app-manifest.firebaseapp.com/).  Make sure to update the images referenced in the zip provided when importing to the media node of your solution.
 
 For more information please follow the wiki [here](https://wiki.servoy.com/pages/viewpage.action?pageId=22413412)
 
