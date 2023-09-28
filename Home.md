@@ -12,6 +12,14 @@ In order to build the binary correctly with all features we need to first regist
 
 You can use Servoy's [Cloud Control Center](https://admin.servoy-cloud.eu/) to generate a binary.
 
+![image](https://github.com/Servoy/svyMobile/assets/7150474/94e9c8b2-0996-4a9c-a484-f466521c812a)
+![image](https://github.com/Servoy/svyMobile/assets/7150474/38314034-1886-4e95-9a71-7f1aee620aa6)
+![image](https://github.com/Servoy/svyMobile/assets/7150474/6b3a354c-8bf6-40ac-ba37-26b2bc2df7cd)
+![image](https://github.com/Servoy/svyMobile/assets/7150474/978a4de7-11d6-4657-998f-cd1a65535742)
+![image](https://github.com/Servoy/svyMobile/assets/7150474/22cd3cfe-f61c-4389-9287-094771adacd2)
+
+## 
+
 
 For more deployment details check out the following [guide](https://docs.google.com/document/u/1/d/e/2PACX-1vTVw6Q4RYwnZE9F4f_-kRxxhFX-yV0adL_wdHwADJMNLGwBa9fUQaEF2LWuW3xD_kW3sOowrQZEXbvY/pub?&embedded=true).
 
