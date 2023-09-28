@@ -10,7 +10,7 @@ Creating Binary for iOS/Android Devices
 ----------------------------------------
 In order to build the binary correctly with all features we need to first register for push notification accounts at [FCM](https://firebase.google.com/docs/cloud-messaging/).  Make sure to download the two files (google-services.json,GoogleService-Info.plist) from FCM console after registration.
 
-Use Servoy's [Cloud Control Center](https://admin.servoy-cloud.eu/) The service will help you fill out the configurations required and generate a native mobile binary.
+Use Servoy's [Cloud Control Center](https://admin.servoy-cloud.eu/). The service will help you fill out the configurations required and generate a native mobile binary.
 
 ![image](https://github.com/Servoy/svyMobile/assets/7150474/94e9c8b2-0996-4a9c-a484-f466521c812a)
 ![image](https://github.com/Servoy/svyMobile/assets/7150474/38314034-1886-4e95-9a71-7f1aee620aa6)
